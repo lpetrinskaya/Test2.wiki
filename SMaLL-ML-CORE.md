@@ -41,7 +41,7 @@ Scala с использованием определенного интерфе�
 
 Результат:
 
-![](../../tree/main/media/image001.png)
+![](../tree/main/media/image001.png)
 
 # FIT
 
