@@ -41,7 +41,7 @@ Scala с использованием определенного интерфе�
 
 Результат:
 
-![](../../media/image001.png)
+![](../../tree/main/media/image001.png)
 
 # FIT
 
@@ -100,7 +100,7 @@ creativity, influence, threat
 
 Результат:
 
-![](../../../media/image002.png)
+![](../../tree/main/media/image002.png)
 
 ## Classification
 
