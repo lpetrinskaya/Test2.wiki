@@ -100,7 +100,7 @@ creativity, influence, threat
 
 Результат:
 
-![](../media/image002.png)
+![](../../../media/image002.png)
 
 ## Classification
 
